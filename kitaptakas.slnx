@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ClassLibrary/ClassLibrary.csproj" Id="27245cf0-289a-4685-ba72-a91ff5078ef4" />
+  <Project Path="kitaptakas.csproj" />
+</Solution>
